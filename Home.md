@@ -1,6 +1,10 @@
 Welcome to the YAMLScript wiki!
 
-Some links to get you started:
+Important Wiki Links:
+
+* [[Installing YAMLScript]]
+
+External Links:
 
 * [YAMLScript Website](https://yamlscript.org/)
 * [2023 YAMLScript Advent Blog](https://yamlscript.org/posts/advent-2023/)
