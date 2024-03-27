@@ -1,21 +1,23 @@
-There are 3 main things you might want to install regarding YAMLScript:
+YAMLScript has 3 main things you might want to install:
 
-1. The `ys` command line YAMLScript compiler, loader and interpreter tool.
+1. The `ys` compiler, loader and runner command.
 2. The `libyamlscript.so` shared library needed by a YAMLScript loader library for your particular programming language.
 3. The YAMLScript loader library itself, for your particular programming language.
 
-Currently when you install a YAMLScript loader library for your particular programming language you must also install the `libyamlscript.so` shared library of the exact same version.
+Currently when you install a YAMLScript loader library for your particular programming language you must also install the `libyamlscript` shared library of the **exact same version**.
 Fortunately this is simple.
 
 
-### Quick Install of `ys` and `libyamlscript.so`
+### Quick Install of `ys` and `libyamlscript`
 
-You can install both `ys` and `libyamlscript` with a single CLI command.
-`VERSION` defaults to the latest YAMLScript version.
-`PREFIX` defaults to `$HOME/.local`.
-`LIB=1` means only install the shared library.
-`BIN=1` means only install the `ys` binary.
+You can install both `ys` and `libyamlscript` with a single CLI command, where:
 
+* `VERSION` defaults to the latest YAMLScript version.
+* `PREFIX` defaults to `$HOME/.local`.
+* `LIB=1` means only install the shared library.
+* `BIN=1` means only install the `ys` binary.
+
+Examples:
 ```
 $ curl -sSL yamlscript.org/install | bash
 $ curl -sSL yamlscript.org/install | VERSION=0.1.47 bash
