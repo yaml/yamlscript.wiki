@@ -3,7 +3,7 @@ Welcome to the YAMLScript wiki!
 Important Wiki Links:
 
 * [[Installing YAMLScript]]
-* [[YAMLScript Binding Libraries]]
+* [[YAMLScript Loader Libraries]]
 
 External Links:
 
